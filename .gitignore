@@ -1,0 +1,8 @@
+# Bot state
+.project_state.json
+
+# Environment
+.env
+__pycache__/
+*.pyc
+
